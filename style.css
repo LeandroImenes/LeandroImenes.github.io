@@ -1,10 +1,10 @@
 *{
-    font-family: Andy;
+    font-family: Terraria;
     margin: 0;
 }
 @font-face {
-  font-family: 'MinhaFontePersonalizada';
-  src: url('fonts/minha-fonte.ttf') format('truetype');
+  font-family: 'Terraria';
+  src: url('fonts/Terraria.TTF') format('truetype');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -41,7 +41,7 @@ nav ul{
     flex-direction: column;
 }
 .foto{
-    width: 400px;
+    max-width: 400px;
     height: auto;
 }
 section{
@@ -53,12 +53,14 @@ section{
     max-width: 1420px;
     max-height: 300px;
     margin: 10px auto;
+    width:90%
 }
 #sobre{
     display: flex;
     align-items: center;
     gap: 30px;
     font-size: 20px;
+    margin-left: 20px
 }
 #formacao{
     display: flex;
@@ -96,5 +98,45 @@ section{
     width: 30%;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
-    margin-left: 10px;  
+    margin-left: 10px;
+}
+#projetos{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    font-size: 20px;
+    margin-right: 500px;
+    margin-left: 20px;
+}
+#hobbies{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    font-size: 20px;
+    margin-right: 500px;
+    margin-left: 20px;
+    
+}
+.icone-sombra i{
+    flex: 1;
+    font-size: 35px;
+}
+.icone-sombra span{
+    text-align: center;
+}
+.card3{
+    background: #f4f4f4;
+    border-radius: 8px;
+    padding: 15px;
+    width: 15%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-left: 10px;
+}
+.card3 span{
+    text-align: center;
+    margin-left: 7px;
+}
+.card3 i{
+    font-size: 35px;
 }
