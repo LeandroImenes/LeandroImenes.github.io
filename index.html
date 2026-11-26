@@ -3,115 +3,163 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leandro Imenes — Full-Stack Portfolio</title>
+    <!-- Google Fonts: Space Grotesk & JetBrains Mono -->
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
-    <title>Portifólio - Leandro</title>
 </head>
 <body>
+
+    <!-- Animated Vector Background Rings -->
+    <div class="bg-rings">
+        <div class="ring ring-1"></div>
+        <div class="ring ring-2"></div>
+        <div class="ring ring-3"></div>
+    </div>
+
+    <!-- Background Pink Shapes & Details (Autonomous Animations) -->
+    <div class="shape-blob blob-1"></div>
+    <div class="shape-blob blob-2"></div>
+    <div class="pink-dot dot-1"></div>
+    <div class="pink-dot dot-2"></div>
+    <div class="pink-cross">+</div>
+
+    <!-- Header & Navigation Bar -->
     <header>
-        <div class="nome">
-            <h1><center>Portifólio - Leandro Imenes de Oliveira</center></h1><br>
-        </div>
-        <nav>
-            <ul>
-                |
-                <li><a href="#sobre">Sobre</a></li>
-                /
-                <li><a href="#formacao">Formação</a></li>
-                /
-                <li><a href="#projetos">Projetos</a></li>
-                /
-                <li><a href="#hobbies">Hobbies</a></li>
-                /
-                <li><a href="#contato">Contato</a></li>
-                /
-                <li><a href="#redes">Redes sociais</a></li>
-                |
-            </ul>
+        <a href="#" class="logo-box">
+            <div class="logo-icon">LI</div>
+            <span>Leandro Imenes</span>
+        </a>
+
+        <!-- Navigation Links -->
+        <nav class="nav-links">
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#languages">Languages</a>
         </nav>
+
+        <button class="menu-btn" onclick="alert('Interactive Portfolio of Leandro Imenes — Built based on official CV data.')">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
     </header>
-    <section id="sobre">
-        <div class="foto">
-            <img src="fotoperfil.png">
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="tag-banner">Professional Portfolio // Full-Stack Developer</div>
+    <div class="main-title-box">
+        
+        <!-- Contentor que divide o texto à esquerda e a foto à direita -->
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Developer & Systems Student</h1>
+                <p>Building robust web solutions with JavaScript, C, HTML, and CSS. Focused on continuous learning, innovation, and team collaboration.</p>
+                <a href="mailto:leandroimenes@gmail.com" class="contact-pill">GET IN TOUCH ✉</a>
+            </div>
+            
+            <div class="hero-img-box">
+                <img src="fotoperfil.png" alt="Leandro Imenes" class="profile-img">
+            </div>
         </div>
-        <div class="texto">
-            <h1>Sobre Mim</h1>
-            <p>Me chamo Leandro Imenes de Oliveira, tenho 16 anos e atualmente estou cursando o 2° Ano do Ensino Médio na rede SESI. Também estou cursando Desenvolvimento de Sistemas no SENAI.</p>
-        </div>
-    </section>
-    <section id="formacao">
-        <h1>Formação</h1>
-        <div class="cards">
+
+    </div>
+</section>
+
+    <!-- Professional Experience -->
+    <section id="experience" class="content-section">
+        <h2 class="section-title">Experience & Training</h2>
+        <div class="grid-2">
             <div class="card">
-                <h3>Escolaridade</h3>
-                <p>Ensino médio sendo cursado</p>
+                <span class="date">02/2025 – 04/2025</span>
+                <h3>FMT | UNIFIA</h3>
+                <p><strong>Amparo, São Paulo</strong></p>
+                <ul>
+                    <li>Immersive experience with the professional and corporate world.</li>
+                    <li>Dynamic group activities to build networking and teamwork.</li>
+                    <li>Personal development and collaborative competencies.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <span class="date">05/2026 – 05/2026</span>
+                <h3>Chemistry Course (Distance Learning)</h3>
+                <p><strong>Aprenda Mais — Amparo, SP</strong></p>
+                <ul>
+                    <li>Specialization in fundamental concepts of basic chemistry.</li>
+                    <li>Expansion of cross-disciplinary technical knowledge.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="content-section">
+        <h2 class="section-title">Education</h2>
+        <div class="grid-2">
+            <div class="card">
+                <span class="date">Ongoing — 2026</span>
+                <h3>High School</h3>
+                <p><strong>Escola SESI Waldyr Beira CE 356</strong></p>
+                <p>Amparo, São Paulo</p>
+            </div>
+
+            <div class="card">
+                <span class="date">Ongoing — 2026</span>
+                <h3>Systems Development</h3>
+                <p><strong>SENAI</strong></p>
+                <p>Technical training focused on modern programming and software engineering.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="content-section">
+        <h2 class="section-title">Skills & Competencies</h2>
+        <div class="skills-container">
+            <div class="skill-tag">JavaScript</div>
+            <div class="skill-tag">C Language</div>
+            <div class="skill-tag">HTML5 & CSS3</div>
+            <div class="skill-tag">Microsoft Office (Intermediate)</div>
+            <div class="skill-tag">Teamwork & Communication</div>
+            <div class="skill-tag">Goal-Oriented Focus</div>
+        </div>
+    </section>
+
+    <!-- Languages -->
+    <section id="languages" class="content-section">
+        <h2 class="section-title">Languages</h2>
+        <div class="grid-2">
+            <div class="card">
+                <h3>English (B2)</h3>
+                <p>Upper-Intermediate to Fluent — Excellent technical comprehension and communication.</p>
             </div>
             <div class="card">
-                <h3>Curso profissionalizante</h3>
-                <p>Curso de profissionalização FMT</p>
-            </div>
-            <div class="card">
-                <h3>Curso de química</h3>
-                <p>Curso de Química Aprenda Mais</p>
+                <h3>French (A1)</h3>
+                <p>Beginner Level — Basic foundational knowledge.</p>
             </div>
         </div>
     </section>
-    <section id="projetos">
-        <h1>Projetos</h1>
-        <div class="cards">
-            <div class="card2">
-                <h3>Campanha</h3>
-                <p>Campanha contra a dengue, realizada com minha turma do FMT</p>
-            </div>
-            <div class="card2">
-                <h3>Listas em C</h3>
-                <p>Listas de exercícios na linguagem C feitas nas aulas de Lógica de programação</p>
-            </div>
-            <div class="card2">
-                <h3>Projeto CRONOSesi</h3>
-                <p>Projeto realizado pelo meu grupo para o trabalho Shark Tank</p>
-            </div>
-        </div>
-    </section>
-    <section id="hobbies">
-        <h1>Hobbies</h1>
-        <div class="cards">
-            <div class="card3">
-                <i class="fa-solid fa-drum" style="color: rgb(0, 0, 0);"></i>
-                <span>Tocar bateria</span>
-            </div>
-            <div class="card3">
-                <i class="fa-solid fa-gamepad" style="color: rgb(0, 0, 0);"></i>
-                <span>Jogar</span>
-            </div>
-            <div class="card3">
-                <i class="fa-solid fa-book" style="color: rgb(0, 0, 0);"></i>
-                <span>Ler</span>
-            </div>
-        </div>
-    </section>
-    <section id="contato">
-        <h1>Me contate</h1>
-        <center>
-        <form>
-            <label>Nome completo:</label>
-            <input type="text" required><br>
-            <label>Email:</label>
-            <input type="email" required><br>
-            <label>Mensagem:</label>
-            <textarea></textarea><br>
-            <button type="submit">Enviar</button>
-        </form>
-        </center>
-    </section>
-    <section id="redes">
-        <p>
-            Acesse o meu <a href="https://www.instagram.com/leandro.imenes_/" target="_blank">Instagram</a><br>
-            Acesse o meu <a href="https://github.com/LeandroImenes" target="_blank">Github</a>
-        </p>
-    </section>
+
+    <!-- Footer / Contact -->
     <footer>
-        <p>&copy; 2026 Meu Portifólio</p>
+        <div class="footer-content">
+            <div>
+                <h2>Location</h2>
+                <p>📍 Amparo, São Paulo, Brazil</p>
+            </div>
+            <div>
+                <h2>Direct Contacts</h2>
+                <p>📞 +55 (19) 99951-0669</p>
+                <p>📧 leandroimenes@gmail.com</p>
+                <a href="https://leandroimenes.github.io/cv/" target="_blank">🔗 View Original Web CV</a>
+            </div>
+        </div>
+        <div class="copy">
+            <p>&copy; 2026 Leandro Imenes de Oliveira. All rights reserved.</p>
+        </div>
     </footer>
+
 </body>
 </html>
